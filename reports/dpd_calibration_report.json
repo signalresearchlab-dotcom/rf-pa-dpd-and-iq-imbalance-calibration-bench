@@ -1,0 +1,30 @@
+{
+  "capture_file": "data/ofdm_64qam_pa_nonlinear_20msps.cf32",
+  "capture_sha256": "d706e36680e3f751c6709d0c361a310ad83eb13d906e91827447cacab6349745",
+  "sample_rate_hz": 20000000.0,
+  "reference_run": {
+    "rms_drive": 0.44,
+    "iq_calibration": {
+      "iq_suppression_before_db": 17.43,
+      "iq_suppression_after_db": 23.98,
+      "dc_removed": true
+    },
+    "evm_raw_pct": 9.771,
+    "evm_iq_only_pct": 5.124,
+    "evm_dpd_linearized_pct": 1.237,
+    "nmse_raw_db": -18.99,
+    "nmse_dpd_db": -35.27,
+    "aclr_raw": {
+      "aclr_lower_dbc": -41.03,
+      "aclr_upper_dbc": -43.86,
+      "aclr_worst_dbc": -41.03
+    },
+    "aclr_dpd": {
+      "aclr_lower_dbc": -46.77,
+      "aclr_upper_dbc": -48.48,
+      "aclr_worst_dbc": -46.77
+    },
+    "aclr_improvement_db": 5.74
+  },
+  "hardware_status": "NOT_EXECUTED (synthetic 20 MSPS complex64 64-QAM OFDM transceiver benchmark)"
+}
