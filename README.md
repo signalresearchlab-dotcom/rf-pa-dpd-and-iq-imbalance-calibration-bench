@@ -20,3 +20,11 @@ python3 generate_artifacts.py
 - **IQ File:** `data/ofdm_64qam_pa_nonlinear_20msps.cf32` (`complex64`, `20 MSPS`, 96-symbol `64-QAM OFDM` capture under PA + I/Q distortion)
 - **Audit Report & SHA-256:** `reports/dpd_calibration_report.json`
 - **Verification Status:** `5/5 pytest` passing (`hardware_status: NOT_EXECUTED`).
+
+---
+
+## Author & License
+
+- **Author:** Shahnawaz Khurram — Principal RF & DSP Engineer
+- **Organization:** [Signal Research Lab](https://github.io)
+- **License:** MIT License (`Copyright (c) 2026 Shahnawaz Khurram — Signal Research Lab`)

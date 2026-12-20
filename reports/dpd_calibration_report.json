@@ -1,4 +1,6 @@
 {
+  "author": "Shahnawaz Khurram",
+  "organization": "Signal Research Lab",
   "capture_file": "data/ofdm_64qam_pa_nonlinear_20msps.cf32",
   "capture_sha256": "d706e36680e3f751c6709d0c361a310ad83eb13d906e91827447cacab6349745",
   "sample_rate_hz": 20000000.0,
